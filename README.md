@@ -1,0 +1,1 @@
+This project is using langgraph with gemini api to search online add give you the last news and you can save the information in markdown file if you want this 
